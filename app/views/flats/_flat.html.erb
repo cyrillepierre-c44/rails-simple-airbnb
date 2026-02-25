@@ -1,0 +1,29 @@
+<div class="card-body" id="<%= dom_id flat %>">
+  <div class="card-title">
+    <strong>Name:</strong>
+    <%= flat.name %>
+  </div>
+
+  <div class="card-title">
+    <strong>Address:</strong>
+    <%= flat.address %>
+  </div>
+
+  <div class="card-title">
+    <strong>Description:</strong>
+    <p class="card-text"><%= flat.description %></p>
+  </div>
+
+  <div class="card-title">
+    <strong>Price per night:</strong>
+    <%= flat.price_per_night %>
+  </div>
+
+  <div class="card-title">
+    <strong>Number of guests:</strong>
+    <%= flat.number_of_guests %>
+  </div>
+
+  <%= link_to "Show this flat", flat, class: "btn btn-primary pl-5"%>
+
+</div>

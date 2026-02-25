@@ -1,0 +1,18 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Flats" %>
+
+<h1 class="text-center">All our Flats (<%= @flats.count %>)</h1>
+
+<div class="container d-flex  align-content-center flex-wrap p-2">
+  <div class="justify-content" id="flats">
+    <div class="col-12 col-sm-6 col-lg-4">
+      <% @flats.each do |flat| %>
+        <div class="card row mb-3">
+          <div><%= render flat %></div>
+        </div>
+      <% end %>
+    </div>
+  </div>
+<%= link_to "New flat", new_flat_path, class: "btn btn-secondary"%>
+</div>
